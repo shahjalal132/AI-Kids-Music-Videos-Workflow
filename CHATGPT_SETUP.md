@@ -33,7 +33,7 @@ Mac or Windows.
 4. Answer the two intake questions.
 
 ### 2. ChatGPT web or mobile, cloud browser
-1. Open a new chat, pick **Work** where available, paste the short prompt and ask ChatGPT to use its cloud browser.
+1. Open a new chat, pick **Work** where available, paste the system prompt and ask ChatGPT to use its cloud browser.
 2. The cloud browser has its own session. When ChatGPT reaches a sign-in page it asks you to **take over the browser**: sign in yourself, then hand control back. Never type your password or a code into the chat.
 3. Answer the two intake questions.
 
