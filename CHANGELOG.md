@@ -1,8 +1,15 @@
 # Changelog
 
+## v4.0.0-rc2 (2026-12-22): one standalone system prompt
+
+### Changed
+- **`SYSTEM_PROMPT.md` now holds every instruction** (Sections 0–9). The prompt no longer opens a playbook from GitHub, so it works the same when pasted into a chat, added to a Project or copied from the community page.
+- **Removed** `PLAYBOOK.md`, the four `playbook/` part files, `PROMPT_COMPACT.md` and `tools/split_playbook.py`; every file now points to `SYSTEM_PROMPT.md`.
+- The instruction text itself is unchanged from rc1, apart from wording that referred to the playbook files.
+
 ## v4.0.0-rc1 (2026-12-22): rebuilt for VideoExpress 4.0
 
-A rewrite of the AI Kids Music Videos (nursery-rhyme music video) workflow, previously v2.12.0, a single 88,000-character system prompt with a JSON workflow file, a prompt-book file and state files. It now uses the same package layout as the Historical Documentary, VOX Style and English Learning workflows: a short loader prompt, a public playbook with four part files, a compact backup, an example and an Agent Skill.
+A rewrite of the AI Kids Music Videos (nursery-rhyme music video) workflow, previously v2.12.0, a single 88,000-character system prompt with a JSON workflow file, a prompt-book file and state files. It now uses the same package layout as the Historical Documentary, VOX Style and English Learning workflows: a prompt, an example and an Agent Skill (rc1 loaded a public playbook in four parts; rc2 puts everything in the system prompt).
 
 ### Removed (permissions and claims that the agent must not take for the user)
 - **The "Reply GO" approval round** and its long "what GO covers" lists. The two intake answers are the go-ahead; routine creative and production steps need no further approval.
@@ -16,7 +23,7 @@ A rewrite of the AI Kids Music Videos (nursery-rhyme music video) workflow, prev
 - **One short clip prompt form** replaces the long mouth-locked template and its checks: opening-frame keep, identity, the closed-lip smile set once at the very beginning and held, one action, emotion through eyes/head/hands/posture, moving surroundings, one gentle camera move, "only [Name]… nothing new appears". In the test, all 8 clips held the closed-mouth smile (pictures with open-mouth smiles closed them within the first second).
 - **Clip settings:** Advanced Mode on, video prompt enhancer off, **Video Only (No Sound)** on, Manual Video Length per scene. Clips are made **one at a time**: VideoExpress refuses a new clip while one is rendering.
 - **Timing:** whole-second lengths summing to the song length rounded up; the app renders a little longer (5 s → 5.17 s, 6 s → 6.58 s); the edit shortens clips by dragging their right edges and **Auto Align Clips**, so the video ends exactly with the song.
-- **Song on track 2:** Add to Timeline puts audio at the end of track 1; the playbook drags it to track 2 at 00:00:00.
+- **Song on track 2:** Add to Timeline puts audio at the end of track 1; the prompt drags it to track 2 at 00:00:00.
 - **Getting the files in:** the built-in **Import from Artistly** and **Import from CloneVoice.ai** first; if they show nothing, download and **Upload file**.
 - **CloneVoice's new music page:** Your Lyrics (up to about 1,300 characters) with the **Kids-Rhymes** style chip, Lyric Preview, Generate Music, My Audio, Download.
 - **Artistly Nursery Rhymes:** pictures come back in song order in Personal Designs; the dimension must be changed from 1:1 to 16:9 or 9:16.

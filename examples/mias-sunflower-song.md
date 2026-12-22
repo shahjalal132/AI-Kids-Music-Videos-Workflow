@@ -1,6 +1,6 @@
 # Example: Mia's Sunflower Song (Landscape 16:9, 46 s, 8 scenes)
 
-The tested production of v4.0.0-rc1, written out in full: the character record, the lyrics, the song settings, the scene list, the lengths and every clip prompt. Produced end to end on 2026-12-22 (Artistly production app; pre-release CloneVoice and VideoExpress servers). All 8 clips were accepted on the first try and kept the closed-mouth smile.
+The tested production of v4.0.0-rc1/rc2 (same instructions), written out in full: the character record, the lyrics, the song settings, the scene list, the lengths and every clip prompt. Produced end to end on 2026-12-22 (Artistly production app; pre-release CloneVoice and VideoExpress servers). All 8 clips were accepted on the first try and kept the closed-mouth smile.
 
 ## Intake
 
@@ -61,7 +61,7 @@ The song was uploaded with dimension 16:9 (1344 × 768). Eight pictures came bac
 
 Requested total 46 s (song 45.8 s rounded up). Rendered total 50.0 s, trimmed to 45.8 s in the edit.
 
-**Scene check note.** Scene 4 has a small second child in the background, and she stays in the clip. In the test the scene was kept; under the rc1 scene check (PLAYBOOK 4c) a clear extra person means leaving the scene out and giving its 6 s to scenes 3 and 5.
+**Scene check note.** Scene 4 has a small second child in the background, and she stays in the clip. In the test the scene was kept; under the scene check (system prompt Section 4c) a clear extra person means leaving the scene out and giving its 6 s to scenes 3 and 5.
 
 ## Clip prompts (Video and Audio Prompt)
 
@@ -117,7 +117,7 @@ Use the supplied image as the opening frame and keep Mia, her yellow dress, the 
 
 ## Edit and export
 
-1. Clips 1–8 added to the timeline in order; Save Project As right after clip 1 (the test used `Mia's Sunflower Song - v4 test`; the playbook name form is `[Song title] - Kids Music`).
+1. Clips 1–8 added to the timeline in order; Save Project As right after clip 1 (the test used `Mia's Sunflower Song - v4 test`; the prompt's name form is `[Song title] - Kids Music`).
 2. Song Add to Timeline (landed on track 1), dragged to track 2 at 00:00:00.
 3. The six 6.58 s clips each shortened by about 0.67 s by dragging their right edges, with Auto Align Clips after each; the last clip then ended exactly with the song.
 4. Save → Export Video → High, FullHD, mp4 → Create.

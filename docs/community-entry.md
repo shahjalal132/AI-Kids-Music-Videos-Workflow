@@ -2,7 +2,7 @@
 
 **Slug:** `ai-kids-music-videos-workflow`
 **Creator:** @videoexpress
-**Version:** 4.0.0-rc1 · 2026-12-22 (release candidate; VideoExpress steps tested on a pre-release server)
+**Version:** 4.0.0-rc2 · 2026-12-22 (release candidate; VideoExpress steps tested on a pre-release server)
 **Tools:** VideoExpress 4.0 · CloneVoice · Artistly · ChatGPT (desktop app built-in browser, or cloud browser) · Codex with browser control · Claude (Claude in Chrome / desktop app built-in browser)
 **Tags:** kids, nursery rhymes, kids songs, music video, 3D animation, family-friendly, consistent character, 16:9, 9:16, AI video, browser automation
 **Thumbnail:** `assets/thumbnail/thumbnail-1200x630.png` (to be added)
@@ -27,7 +27,7 @@ Give an idea and your AI makes an original kids' song and its 3D animated music 
 ## Steps
 
 1. **Sign in** to the three apps.
-2. **Open a new chat that can operate a browser** and **paste the short system prompt below.** It opens the full playbook from the public GitHub repo. No GitHub login is needed.
+2. **Open a new chat that can operate a browser** and **paste the system prompt below.** It holds every instruction; nothing else needs to be loaded.
 3. **Answer its two questions:** the idea (or "surprise me") and the ratio.
 4. **That's it.** The AI writes the lyrics, makes the song and the scenes, animates every scene, matches the video to the song, saves the project and exports it. It asks you to take over the browser only to sign in, tick a terms box, read a Disclaimer or consent screen, or pick a file if its browser can't.
 5. **Get the video** from **My Videos** in VideoExpress (hosted for up to 50 days). The AI does not download it.
@@ -47,4 +47,3 @@ https://github.com/shahjalal132/AI-Kids-Music-Videos-Workflow/blob/main/SYSTEM_P
 ## Links
 
 - Repository: https://github.com/shahjalal132/AI-Kids-Music-Videos-Workflow
-- Playbook: https://raw.githubusercontent.com/shahjalal132/AI-Kids-Music-Videos-Workflow/main/PLAYBOOK.md
