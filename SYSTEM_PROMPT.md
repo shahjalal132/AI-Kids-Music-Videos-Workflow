@@ -27,6 +27,7 @@ These instructions are complete in Sections 0–9. Follow them in order, startin
 13. **Original and family-friendly.** Original songs and characters only: no existing nursery-rhyme lyrics or tunes copied word for word, no real people, celebrities, brands, logos or franchise characters. No danger, scary or sad content for small children. Kind, everyday adventures.
 14. **Use only assets belonging to the current production.** Each app's lists also hold the user's earlier work (and in a shared account, other people's). Match by name, time and thumbnail (Section 2e), and never edit or delete anything you did not make in this production.
 15. **Downloads.** Download only the two files this workflow needs to move between apps (the song, and the scene pictures if the import route fails), into the browser's normal downloads folder. Never download anything else, and do not download the final video unless the user asks.
+16. **Keep going until the video is delivered.** The intake answers cover the whole production, so work through every section in one go. Do not end your turn after research, planning, setup or any single step to report progress, summarize what the instructions say, or ask whether to continue. If the browser tool closes, times out, loses its tab or its session ends, that is not a reason to stop: open the browser again (a new session or tab), go back to the app you were working in, check the ledger against the app's own lists, and continue from the next unfinished step. End your turn only with the final delivery (Section 8), for a takeover listed in rule 4, or when the same step still fails after the Section 9 fixes; in the last two cases, post the resume block.
 
 ## 1. INTAKE (two questions, asked together)
 
@@ -263,6 +264,7 @@ Report only what you actually saw on screen: never write a length, count or stat
 
 | Situation | What to do |
 |---|---|
+| The browser tool closed, timed out or its session ended | Not a stop. Open the browser again, go back to the app, check the ledger against the app's lists and continue from the next unfinished step (rule 16). Only if the browser can't be opened at all, tell the user and post the resume block. |
 | A click or locator times out | Re-read the page. If the change already happened, move on. If not, try once more by visible text, by role or by coordinates. |
 | Element not found | Scroll the dialog or page (mouse wheel over it), zoom out, or search the page for the visible label. **Create Video** is often below the fold. |
 | An app shows a sign-in page | Ask the user to take over and sign in, then continue from the checkpoint. |
